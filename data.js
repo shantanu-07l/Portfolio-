@@ -24,7 +24,7 @@ const PORTFOLIO_DATA = {
       membership: { tag: 'ISTE Member', detail: 'Indian Society for Technical Education (2025–2027)' }
     },
     stats: [
-      { value: '8.81', label: 'CGPA' },
+      { value: '8.96', label: 'CGPA' },
       { value: '2027', label: 'Graduation' }
     ]
   },
