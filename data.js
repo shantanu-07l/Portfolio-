@@ -14,20 +14,20 @@ const PORTFOLIO_DATA = {
   },
   about: {
     paragraphs: [
-      { 
-        text: "I'm a final-year Information Technology undergraduate (2027) with strong foundations in", 
+      {
+        text: "I'm a final-year Information Technology undergraduate (2027) with strong foundations in",
         highlights: ['Data Structures & Algorithms (Java)'],
         rest: " and hands-on experience in Full Stack Development."
       },
-      { 
-        text: "Skilled in building", 
-        highlights: ['REST APIs', 'secure authentication', 'MERN stack'], 
-        rest: ", and developing scalable full-stack web applications backed by clean architecture and robust security." 
+      {
+        text: "Skilled in building",
+        highlights: ['REST APIs', 'secure authentication', 'MERN stack'],
+        rest: ", and developing scalable full-stack web applications backed by clean architecture and robust security."
       },
-      { 
-        text: "Seeking", 
-        highlights: ['Software Development Engineer', 'Backend Developer'], 
-        rest: " opportunities where I can solve challenging problems and build impactful systems." 
+      {
+        text: "Seeking",
+        highlights: ['Software Development Engineer', 'Backend Developer'],
+        rest: " opportunities where I can solve challenging problems and build impactful systems."
       }
     ],
     education: {
@@ -38,79 +38,79 @@ const PORTFOLIO_DATA = {
       gpa: '8.96 / 10.0'
     },
     stats: [
-      { value: '8.96', label: 'GPA / 10.0' },
-      { value: '500+', label: 'LeetCode Problems' },
+      { value: '8.96', label: 'CGPA / 10.0' },
+      { value: '500+', label: 'LeetCode Solved' },
       { value: 'Rank 21', label: 'GFG Institute Rank' },
       { value: '2027', label: 'Graduation Year' }
     ]
   },
   skills: [
-    { 
-      category: 'Languages', 
-      icon: 'code', 
-      items: ['Java', 'JavaScript'] 
+    {
+      category: 'Languages',
+      icon: 'code',
+      items: ['Java', 'JavaScript']
     },
-    { 
-      category: 'Frontend', 
-      icon: 'layout', 
-      items: ['React.js', 'HTML5', 'CSS3'] 
+    {
+      category: 'Frontend',
+      icon: 'layout',
+      items: ['React.js', 'HTML5', 'CSS3']
     },
-    { 
-      category: 'Backend', 
-      icon: 'server', 
-      items: ['Node.js', 'Express.js', 'REST APIs', 'MVC Architecture'] 
+    {
+      category: 'Backend',
+      icon: 'server',
+      items: ['Node.js', 'Express.js', 'REST APIs', 'MVC Architecture']
     },
-    { 
-      category: 'Databases', 
-      icon: 'database', 
-      items: ['MongoDB', 'Mongoose', 'SQL'] 
+    {
+      category: 'Databases',
+      icon: 'database',
+      items: ['MongoDB', 'Mongoose', 'SQL']
     },
-    { 
-      category: 'AI Technologies', 
-      icon: 'brain', 
-      items: ['Generative AI', 'LLMs', 'RAG (Basic)'] 
+    {
+      category: 'AI Technologies',
+      icon: 'brain',
+      items: ['Generative AI', 'LLMs', 'RAG (Basic)']
     },
-    { 
-      category: 'Developer Tools', 
-      icon: 'wrench', 
-      items: ['Git', 'GitHub', 'Postman', 'VS Code', 'Render', 'Vercel'] 
+    {
+      category: 'Developer Tools',
+      icon: 'wrench',
+      items: ['Git', 'GitHub', 'Postman', 'VS Code', 'Render', 'Vercel']
     },
-    { 
-      category: 'Core CS', 
-      icon: 'cpu', 
-      items: ['Data Structures & Algorithms', 'OOP', 'DBMS', 'Computer Networks', 'Operating Systems'] 
+    {
+      category: 'Core CS',
+      icon: 'cpu',
+      items: ['Data Structures & Algorithms', 'OOP', 'DBMS', 'Computer Networks', 'Operating Systems']
     }
   ],
   certifications: [
-    { 
-      title: 'Data Structures And Algorithms using Java', 
-      issuer: 'Apna College', 
-      type: 'Certification' 
+    {
+      title: 'Data Structures And Algorithms using Java',
+      issuer: 'Apna College',
+      type: 'Certification'
     },
-    { 
-      title: 'Full Stack Web Development', 
-      issuer: 'Apna College', 
-      type: 'Certification' 
+    {
+      title: 'Full Stack Web Development',
+      issuer: 'Apna College',
+      type: 'Certification'
     },
-    { 
-      title: 'JavaScript Certification', 
-      issuer: 'IBM SkillsBuild', 
-      type: 'Certification' 
+    {
+      title: 'JavaScript Certification',
+      issuer: 'IBM SkillsBuild',
+      type: 'Certification'
     },
-    { 
-      title: 'Artificial Intelligence Fundamentals', 
-      issuer: 'IBM SkillsBuild', 
-      type: 'Certification' 
+    {
+      title: 'Artificial Intelligence Fundamentals',
+      issuer: 'IBM SkillsBuild',
+      type: 'Certification'
     },
-    { 
-      title: '500+ DSA Problems Solved', 
-      issuer: 'LeetCode (Strengthening Coding & Problem Solving)', 
-      type: 'Achievement' 
+    {
+      title: '500+ DSA Problems Solved',
+      issuer: 'LeetCode (Strengthening Coding & Problem Solving)',
+      type: 'Achievement'
     },
-    { 
-      title: 'Institute Rank 21', 
-      issuer: 'GeeksforGeeks (Problem Solving & Coding Practice)', 
-      type: 'Achievement' 
+    {
+      title: 'Institute Rank 21',
+      issuer: 'GeeksforGeeks (Problem Solving & Coding Practice)',
+      type: 'Achievement'
     }
   ],
   projects: [
