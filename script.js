@@ -3,6 +3,7 @@ function getIcon(name) {
     'code': `<svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>`,
     'layout': `<svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>`,
     'server': `<svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>`,
+    'database': `<svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>`,
     'cpu': `<svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>`,
     'wrench': `<svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>`,
     'brain': `<svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z"></path><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z"></path></svg>`,
@@ -13,6 +14,7 @@ function getIcon(name) {
     'calendar': `<svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>`,
     'github': `<svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>`,
     'leetcode': `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414 0-1.954l-6.77-6.646c-.742-.727-1.897-.732-2.652-.01l-.014.014-4.248 4.168a2.532 2.532 0 0 1-1.396.657 2.457 2.457 0 0 1-1.637-.588 2.364 2.364 0 0 1-.806-1.745c0-1.077.728-2.029 1.767-2.316l8.807-8.643a1.375 1.375 0 0 0 .408-1.253 1.375 1.375 0 0 0-1.374-1.254zm10.435 15.345l-2.396 2.392c-2.211 2.207-5.815 2.239-8.063.074l-4.277-4.193a5.938 5.938 0 0 1-1.271-1.818 5.83 5.83 0 0 1-.349-1.017 5.527 5.527 0 0 1-.062-2.362 5.35 5.35 0 0 1 .125-.513 5.266 5.266 0 0 1 1.209-2.104l3.854-4.126 5.406-5.788a1.374 1.374 0 0 1 1.922 0l8.777 8.611c1.039.287 1.767 1.239 1.767 2.316a2.364 2.364 0 0 1-.806 1.745 2.457 2.457 0 0 1-1.637.588 2.532 2.532 0 0 1-1.396-.657l-4.248-4.168-.014-.014c-.755-.722-1.91-.717-2.652.01l-6.77 6.646c-.54.54-.54 1.414 0 1.954l6.77 6.646c.755.722 1.91.717 2.652-.01l.014-.014 4.248-4.168a2.532 2.532 0 0 1 1.396-.657 2.457 2.457 0 0 1 1.637.588 2.364 2.364 0 0 1 .806 1.745c0 1.077-.728 2.029-1.767 2.316z"></path></svg>`,
+    'gfg': `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm-1.25 17.5c-2.485 0-4.5-2.015-4.5-4.5s2.015-4.5 4.5-4.5c1.228 0 2.342.492 3.15 1.286l-1.35 1.35c-.47-.46-1.11-.736-1.8-.736-1.436 0-2.6 1.164-2.6 2.6s1.164 2.6 2.6 2.6c1.17 0 2.16-.77 2.48-1.85h-2.48v-1.9h4.48c.05.26.08.53.08.8 0 2.76-1.95 4.85-4.56 4.85z"></path></svg>`,
     'external-link': `<svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>`
   };
   return icons[name] || '';
@@ -36,7 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
       `).join('');
     }
 
-    // Certifications Grid
+    // Certifications & Achievements Grid
     const certGrid = document.getElementById('certGrid');
     if (certGrid && PORTFOLIO_DATA.certifications) {
       certGrid.innerHTML = PORTFOLIO_DATA.certifications.map(cert => `
@@ -60,6 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <div class="project-icon">${getIcon(project.icon || 'code')}</div>
               <h3 class="project-title">${project.title}</h3>
             </div>
+            ${project.date ? `<span class="project-date">${project.date}</span>` : ''}
           </div>
           <p class="project-desc">${project.description}</p>
           <div class="project-tech">
@@ -230,7 +233,7 @@ document.addEventListener('DOMContentLoaded', () => {
         setError(nameInput, false);
       }
 
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      const emailRegex = /^[^\s@]+@[^\s@]+.[^\s@]+$/;
       if (!emailRegex.test(emailInput.value.trim())) {
         setError(emailInput, true);
         isValid = false;
