@@ -86,12 +86,21 @@ body {
 
 /* Button & Link Effects */
 .btn {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
   border-radius: 8px;
   text-decoration: none;
   transition: all 0.3s ease;
   cursor: pointer;
   border: none;
+}
+
+.btn svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
 }
 
 .btn.btn-primary, .btn.btn-outline {
@@ -271,6 +280,7 @@ body {
 
 .hero-cta-group {
   display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
   margin-bottom: 2rem;
 }
@@ -948,6 +958,16 @@ body {
   left: 0;
 }
 
+.exp-actions {
+  display: flex;
+  gap: 0;
+  width: 100%;
+  margin-top: 1.5rem;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
 /* Contact Section */
 .contact-subtitle {
   text-align: center;
@@ -1214,6 +1234,9 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
+  }
+  .hero-cta-group {
+    justify-content: center;
   }
   .hero-image {
     width: 100%;

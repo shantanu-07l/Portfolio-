@@ -166,7 +166,9 @@ const PORTFOLIO_DATA = {
       role: 'Full-Stack Developer Intern – Virtual',
       company: 'Codec Technologies Pvt. Ltd.',
       duration: 'Dec 2025 – Jan 2026',
-      badge: 'Virtual Internship',
+      badge: 'AICTE & ICAC Approved',
+      certificate: 'assets/certificates/Codec_Technologies_Internship_Certificate.pdf',
+      certificateDownloadName: 'Shantanu_Sapkal_Codec_Technologies_Internship_Certificate.pdf',
       responsibilities: [
         'Completed mentor-guided training in full-stack development, covering React.js, Node.js, Express.js, and MongoDB.',
         'Gained hands-on experience in full-stack application development, including CRUD operations, REST APIs, user authentication, and database integration.'
