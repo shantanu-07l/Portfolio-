@@ -1,6 +1,6 @@
 # Shantanu Sapkal — Portfolio 💻
 
-A modern, responsive personal developer portfolio built to showcase my skills, projects, certifications, education, and professional experience as a Full Stack Developer.
+A modern, responsive personal developer portfolio built to showcase my skills, projects, certifications, achievements, education, and experience as a Full-Stack & Backend Developer.
 
 🔗 **Live Demo:** https://shantanuportfolio-six.vercel.app
 
@@ -28,13 +28,13 @@ A modern, responsive personal developer portfolio built to showcase my skills, p
 * **Responsive Portfolio** — Fully responsive portfolio designed for desktop, tablet, and mobile devices
 * **Single-Page Design** — All portfolio sections are available through smooth single-page navigation
 * **Hero Section** — Personal introduction, role, bio, social links, and resume download
-* **About Section** — Personal summary, education, CGPA, graduation information, and ISTE membership
+* **About Section** — Personal summary, education, CGPA, graduation information, and coding achievements
 * **Skills Section** — Categorized technical skills with dynamically generated skill cards
 * **Projects Section** — Showcase of major projects with technology stacks, descriptions, GitHub repositories, and live demos
 * **Experience Section** — Timeline-based professional experience and responsibilities
-* **Certifications** — Display of technical certifications and job simulations
+* **Certifications & Achievements** — Display of technical certifications and competitive programming achievements
 * **Contact Section** — Contact form with client-side validation and email integration
-* **Social Links** — Direct links to GitHub, LinkedIn, LeetCode, and email
+* **Social Links** — Direct links to GitHub, LinkedIn, LeetCode, GeeksforGeeks, and email
 * **Resume Download** — Downloadable PDF resume
 * **Smooth Scrolling** — Smooth navigation between portfolio sections
 * **Active Navigation** — Automatically highlights the currently visible section
@@ -68,13 +68,14 @@ Contact
 The hero section introduces:
 
 * Name
-* Full Stack Developer role
+* Full-Stack & Backend Developer role
 * Professional summary
 * View My Work button
 * Resume Download button
 * GitHub
 * LinkedIn
 * LeetCode
+* GeeksforGeeks
 * Email
 
 ### About Me
@@ -86,30 +87,31 @@ Contains:
 * MERN stack experience
 * Career objective
 * Bachelor of Engineering in Information Technology
-* PCET's Nutan Maharashtra Institute of Engineering and Technology
-* CGPA
-* Graduation year
-* ISTE membership
+* PCET Nutan Maharashtra Institute of Engineering and Technology, Pune
+* CGPA: 8.96 / 10.0
+* Graduation year (2027)
+* 520+ LeetCode problems solved & GeeksforGeeks Institute Rank 19
 
 ### Skills
 
 Technical skills are grouped into:
 
-| **Category**          | **Technologies**                                           |
-| --------------------- | ---------------------------------------------------------- |
-| Programming Languages | Java, JavaScript, SQL                                      |
-| Frontend              | React.js, HTML, CSS                                        |
-| Backend               | Node.js, Express.js, MongoDB                               |
-| Core CS               | Data Structures & Algorithms, OOP, DBMS, Computer Networks |
-| Tools                 | Git, GitHub, VS Code                                       |
+| **Category**    | **Technologies**                                      |
+| --------------- | ----------------------------------------------------- |
+| Languages       | Java, JavaScript                                      |
+| Frontend        | React.js (Basics), HTML5, CSS3                        |
+| Backend         | Node.js, Express.js, REST APIs, MVC Architecture, Rate Limiting |
+| Databases       | MongoDB, SQL                                          |
+| Developer Tools | Git, GitHub, VS Code, Render, Vercel                  |
+| Core CS         | Data Structures & Algorithms, OOP, DBMS, Computer Networks |
 
 ### Projects
 
 The portfolio currently showcases:
 
-* **Bodhi AI**
 * **NivasZone**
-* **Personal Portfolio Website**
+* **Bodhi AI**
+* **Personal Portfolio**
 
 Each project contains:
 
@@ -122,27 +124,25 @@ Each project contains:
 
 ### Experience
 
-**MERN Stack Developer Intern — Codec Technologies Pvt. Ltd.**
+**Full-Stack Developer Intern – Virtual — Codec Technologies Pvt. Ltd.** (`Dec 2025 – Jan 2026`)
 
 The experience section highlights:
 
-* Full-stack development using MERN
-* RESTful API development
-* JWT authentication and authorization
-* Backend logic and database design
-* Debugging
-* Real-world development practices
+* Mentor-guided training in full-stack development (React.js, Node.js, Express.js, MongoDB)
+* CRUD operations and REST API development
+* User authentication
+* Database integration
 
-### Certifications
+### Certifications & Achievements
 
 The portfolio includes:
 
 * Data Structures and Algorithms using Java — Apna College
 * Full Stack Web Development — Apna College
-* Learn JavaScript — IBM SkillsBuild
-* Artificial Intelligence Fundamentals — IBM SkillsBuild
-* AWS Solutions Architecture Job Simulation — Amazon Web Services
-* Software Engineering Job Simulation — Accenture Nordics
+* JavaScript — IBM SkillsBuild
+* Git and GitHub — IBM SkillsBuild
+* 520+ DSA Problems Solved — LeetCode
+* Institute Rank 19 — GeeksforGeeks
 
 ---
 
@@ -441,6 +441,7 @@ https://shantanuportfolio-six.vercel.app
 * **LinkedIn:** https://linkedin.com/in/shantanusapkal
 * **GitHub:** https://github.com/shantanu-07l
 * **LeetCode:** https://leetcode.com/u/Shantanu00713
+* **GeeksforGeeks:** https://www.geeksforgeeks.org/user/shantanus7d2w/
 
 ---
 

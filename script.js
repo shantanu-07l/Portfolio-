@@ -93,7 +93,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <p class="exp-company">${getIcon('building')} ${exp.company}</p>
             <p class="exp-duration">${getIcon('calendar')} ${exp.duration}</p>
           </div>
-          <span class="exp-badge">${exp.badge}</span>
+          ${exp.badge ? `<span class="exp-badge">${exp.badge}</span>` : ''}
           <ul class="exp-responsibilities">
             ${exp.responsibilities.map(r => `<li>${r}</li>`).join('')}
           </ul>

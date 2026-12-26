@@ -1,46 +1,47 @@
 const PORTFOLIO_DATA = {
   personal: {
     name: 'Shantanu Sapkal',
-    role: 'Full Stack & Backend Developer',
+    role: 'Full-Stack & Backend Developer',
     eyebrow: "Hello, I'm",
-    bio: 'Final-year Information Technology undergraduate (2027) with strong foundations in Data Structures & Algorithms (Java) and hands-on experience in Full Stack Development. Skilled in building REST APIs, implementing secure authentication, and developing scalable full-stack applications.',
+    bio: 'Final-year Information Technology student (2027) with good knowledge of Data Structures and Algorithms (Java) and hands-on experience in full-stack development using the MERN stack. Skilled in building REST APIs and implementing secure authentication.',
     email: 'shantanusapkal07@gmail.com',
     phone: '+91-8080554708',
     location: 'Pimpri-Chinchwad, Pune',
     linkedin: 'https://linkedin.com/in/shantanusapkal',
     github: 'https://github.com/shantanu-07l',
     leetcode: 'https://leetcode.com/u/Shantanu00713',
-    gfg: 'https://www.geeksforgeeks.org/user/shantanus7d2w/'
+    gfg: 'https://www.geeksforgeeks.org/user/shantanus7d2w/',
+    portfolio: 'https://shantanuportfolio-six.vercel.app'
   },
   about: {
     paragraphs: [
       {
-        text: "I'm a final-year Information Technology undergraduate (2027) with strong foundations in",
-        highlights: ['Data Structures & Algorithms (Java)'],
-        rest: " and hands-on experience in Full Stack Development."
+        text: "I'm a final-year Information Technology student (2027) with good knowledge of",
+        highlights: ['Data Structures and Algorithms (Java)'],
+        rest: ' and hands-on experience in full-stack development using the MERN stack.'
       },
       {
-        text: "Skilled in building",
-        highlights: ['REST APIs', 'secure authentication', 'MERN stack'],
-        rest: ", and developing scalable full-stack web applications backed by clean architecture and robust security."
+        text: 'Skilled in building',
+        highlights: ['REST APIs', 'secure authentication'],
+        rest: ' and developing full-stack web applications with MVC architecture, input validation, and rate limiting.'
       },
       {
-        text: "Seeking",
-        highlights: ['Software Development Engineer', 'Backend Developer'],
-        rest: " opportunities where I can solve challenging problems and build impactful systems."
+        text: 'Seeking a role in',
+        highlights: ['software development', 'backend development'],
+        rest: ' where I can contribute to real-world systems and grow as an engineer.'
       }
     ],
     education: {
       degree: 'Bachelor of Engineering in Information Technology',
       institute: 'PCET Nutan Maharashtra Institute of Engineering and Technology',
-      location: 'Pune, India',
+      location: 'Pune',
       duration: 'Aug 2023 – May 2027',
-      gpa: '8.96 / 10.0'
+      cgpa: '8.96 / 10.0'
     },
     stats: [
       { value: '8.96', label: 'CGPA / 10.0' },
-      { value: '500+', label: 'LeetCode Solved' },
-      { value: 'Rank 21', label: 'GFG Institute Rank' },
+      { value: '520+', label: 'LeetCode Solved' },
+      { value: 'Rank 19', label: 'GFG Institute Rank' },
       { value: '2027', label: 'Graduation Year' }
     ]
   },
@@ -53,37 +54,32 @@ const PORTFOLIO_DATA = {
     {
       category: 'Frontend',
       icon: 'layout',
-      items: ['React.js', 'HTML5', 'CSS3']
+      items: ['React.js (Basics)', 'HTML5', 'CSS3']
     },
     {
       category: 'Backend',
       icon: 'server',
-      items: ['Node.js', 'Express.js', 'REST APIs', 'MVC Architecture']
+      items: ['Node.js', 'Express.js', 'REST APIs', 'MVC Architecture', 'Rate Limiting']
     },
     {
       category: 'Databases',
       icon: 'database',
-      items: ['MongoDB', 'Mongoose', 'SQL']
-    },
-    {
-      category: 'AI Technologies',
-      icon: 'brain',
-      items: ['Generative AI', 'LLMs', 'RAG (Basic)']
+      items: ['MongoDB', 'SQL']
     },
     {
       category: 'Developer Tools',
       icon: 'wrench',
-      items: ['Git', 'GitHub', 'Postman', 'VS Code', 'Render', 'Vercel']
+      items: ['Git', 'GitHub', 'VS Code', 'Render', 'Vercel']
     },
     {
       category: 'Core CS',
       icon: 'cpu',
-      items: ['Data Structures & Algorithms', 'OOP', 'DBMS', 'Computer Networks', 'Operating Systems']
+      items: ['Data Structures & Algorithms', 'OOP', 'DBMS', 'Computer Networks']
     }
   ],
   certifications: [
     {
-      title: 'Data Structures And Algorithms using Java',
+      title: 'Data Structures and Algorithms using Java',
       issuer: 'Apna College',
       type: 'Certification'
     },
@@ -93,86 +89,79 @@ const PORTFOLIO_DATA = {
       type: 'Certification'
     },
     {
-      title: 'JavaScript Certification',
+      title: 'JavaScript',
       issuer: 'IBM SkillsBuild',
       type: 'Certification'
     },
     {
-      title: 'Artificial Intelligence Fundamentals',
+      title: 'Git and GitHub',
       issuer: 'IBM SkillsBuild',
       type: 'Certification'
     },
     {
-      title: '500+ DSA Problems Solved',
-      issuer: 'LeetCode (Strengthening Coding & Problem Solving)',
+      title: '520+ DSA Problems Solved',
+      issuer: 'LeetCode — Problem-solving and logical thinking skills',
       type: 'Achievement'
     },
     {
-      title: 'Institute Rank 21',
-      issuer: 'GeeksforGeeks (Problem Solving & Coding Practice)',
+      title: 'Institute Rank 19',
+      issuer: 'GeeksforGeeks — Consistent coding practice',
       type: 'Achievement'
     }
   ],
   projects: [
-    {
-      title: 'Bodhi AI',
-      icon: 'brain',
-      github: 'https://github.com/shantanu-07l/bodhi-ai',
-      live: 'https://bodhi-ai-eight.vercel.app',
-      date: 'Mar 2026',
-      description: 'A full-stack AI conversational platform featuring persistent chat history, thread management, user profile functionality, and voice interactions.',
-      tech: ['React.js', 'Vite', 'Node.js', 'Express.js', 'MongoDB', 'JavaScript', 'JWT', 'OpenRouter API', 'Sarvam AI'],
-      highlights: [
-        'Developed a full-stack AI conversational platform with persistent chat history, thread management, and user profile functionality.',
-        'Implemented JWT-based authentication using in-memory access tokens and HttpOnly refresh-token cookies, with automatic token renewal and protected routes.',
-        'Strengthened API security using input validation, authorization middleware, rate limiting, bcrypt password hashing, and centralized error handling.',
-        'Integrated OpenRouter API for AI-generated responses and Sarvam AI Speech-to-Text, with audio uploads handled through Multer.',
-        'Designed MVC-based REST APIs backed by MongoDB and deployed the frontend on Vercel and backend on Render.'
-      ]
-    },
     {
       title: 'NivasZone',
       icon: 'home',
       github: 'https://github.com/shantanu-07l/nivaszone',
       live: 'https://nivaszone.onrender.com',
       date: 'Dec 2025',
-      description: 'An Airbnb-style property booking platform supporting property listings, bookings, payments, reviews, and interactive maps with real-time updates.',
-      tech: ['Node.js', 'Express.js', 'MongoDB', 'EJS', 'Mapbox API', 'Cloudinary', 'Passport.js', 'Socket.IO', 'HTML', 'CSS', 'JavaScript'],
+      description: 'Full-stack property booking platform supporting property listings, search, category-based filtering, availability checks, bookings, reviews, and user profiles.',
+      tech: ['Node.js', 'Express.js', 'MongoDB', 'EJS', 'Mapbox API', 'Cloudinary', 'Brevo API', 'Passport.js', 'HTML', 'CSS', 'JavaScript'],
       highlights: [
-        'Developed an Airbnb-style property booking platform supporting property listings, bookings, Payments, reviews, and user profiles.',
-        'Implemented session-based authentication, OTP verification, role-based authorization, and protected routes for users and property owners.',
-        'Designed MVC architecture and REST APIs for listing management, booking and Payments workflows using MongoDB.',
-        'Integrated Mapbox API for location-based listings and Cloudinary with Multer for property image uploads.',
-        'Implemented input validation, rate limiting, security middleware, centralized error handling, and real-time booking notifications using Socket.IO.',
-        'Deployed the application on Render with production environment variables and secure session configuration.'
+        'Developed a full-stack property booking platform supporting property listings, search, category-based filtering, availability checks, bookings, reviews, and user profiles.',
+        'Implemented booking date-overlap checks and a 10-minute temporary booking hold mechanism to reduce booking conflicts, with automatic price calculation, simulated payments, and booking confirmation.',
+        'Designed REST APIs using MVC architecture and MongoDB, implementing session-based authentication, email-based OTP verification, ownership-based authorization, input validation, rate limiting, and centralized error handling.',
+        'Integrated Mapbox geocoding and Cloudinary image storage with Multer, and deployed the application on Render with secure session management.'
       ]
     },
     {
-      title: 'Personal Portfolio Website',
+      title: 'Bodhi AI',
+      icon: 'brain',
+      github: 'https://github.com/shantanu-07l/bodhi-ai',
+      live: 'https://bodhi-ai-eight.vercel.app',
+      date: 'Mar 2026',
+      description: 'Full-stack AI conversational platform supporting text and voice input, saved chat history, thread management, and user profiles.',
+      tech: ['React.js', 'Vite', 'Node.js', 'Express.js', 'MongoDB', 'JavaScript', 'JWT', 'OpenRouter API', 'Sarvam AI'],
+      highlights: [
+        'Developed a full-stack AI conversational platform supporting text and voice input, saved chat history, thread management, and user profiles.',
+        'Implemented dual-token JWT authentication with in-memory access tokens, HttpOnly refresh-token cookies, and protected routes.',
+        'Integrated the OpenRouter LLM API with automatic model fallback to handle API failures, along with Sarvam AI for speech-to-text conversion and Multer for voice input and audio uploads.',
+        'Designed REST APIs using MVC architecture and MongoDB. Implemented authorization middleware, bcrypt password hashing, input validation, rate limiting, CORS, and centralized error handling. Deployed the frontend on Vercel and the backend on Render.'
+      ]
+    },
+    {
+      title: 'Personal Portfolio',
       icon: 'layout',
       github: 'https://github.com/shantanu-07l/Portfolio-',
       live: 'https://shantanuportfolio-six.vercel.app',
-      date: 'Jul 2026',
-      description: 'A sleek, code-themed personal developer portfolio built to showcase projects, technical skills, achievements, and experience.',
-      tech: ['HTML5', 'CSS3', 'JavaScript (ES6)', 'Vercel'],
+      description: 'Responsive portfolio website showcasing technical skills, projects, education, certifications, and achievements.',
+      tech: ['HTML5', 'CSS3', 'JavaScript', 'Vercel'],
       highlights: [
-        'Built a high-performance responsive single-page web app with smooth navigation and scroll-reveal animations.',
-        'Engineered a dynamic, data-driven structure for rapid updates to skills, experience, and project highlights.',
-        'Deployed with custom production build and performance optimizations on Vercel.'
+        'Developed a responsive portfolio website showcasing technical skills, projects, education, certifications, and achievements.',
+        'Designed a user-friendly interface with live project links, professional profiles, and contact information. Deployed the website on Vercel.'
       ]
     }
   ],
   experience: [
     {
-      role: 'MERN Stack Developer Intern – Virtual',
+      role: 'Full-Stack Developer Intern – Virtual',
       company: 'Codec Technologies Pvt. Ltd.',
       duration: 'Dec 2025 – Jan 2026',
-      badge: 'AICTE & ICAC Approved',
+      badge: 'Virtual Internship',
       responsibilities: [
-        'Completed mentor-guided training in MERN stack development, covering React.js, Node.js, Express.js, and MongoDB.',
-        'Practiced building full-stack applications using CRUD operations, REST APIs, authentication, and database integration.',
-        'Implemented user authentication, secure backend routing, and database schema modeling.',
-        'Collaborated in a virtual environment adhering to industry-standard development workflows.'
+        'Completed mentor-guided training in full-stack development, covering React.js, Node.js, Express.js, and MongoDB.',
+        'Gained hands-on experience in full-stack application development, including CRUD operations, REST APIs, user authentication, and database integration.'
       ]
     }
   ]
