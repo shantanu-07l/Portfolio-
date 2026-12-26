@@ -105,12 +105,6 @@ document.addEventListener('DOMContentLoaded', () => {
           <ul class="exp-responsibilities">
             ${exp.responsibilities.map(r => `<li>${r}</li>`).join('')}
           </ul>
-          ${exp.certificate ? `
-            <div class="exp-actions">
-              <a href="${exp.certificate}" target="_blank" rel="noopener" class="project-link" aria-label="View internship certificate">${getIcon('eye')}<span class="project-link-label">View Certificate</span></a>
-              <a href="${exp.certificate}" download="${exp.certificateDownloadName || ''}" class="project-link" aria-label="Download internship certificate">${getIcon('download')}<span class="project-link-label">Download Certificate</span></a>
-            </div>
-          ` : ''}
         </div>
       `).join('');
     }

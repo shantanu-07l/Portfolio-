@@ -958,16 +958,6 @@ body {
   left: 0;
 }
 
-.exp-actions {
-  display: flex;
-  gap: 0;
-  width: 100%;
-  margin-top: 1.5rem;
-  border-radius: 10px;
-  overflow: hidden;
-  border: 1px solid var(--border);
-}
-
 /* Contact Section */
 .contact-subtitle {
   text-align: center;
