@@ -15,6 +15,8 @@ function getIcon(name) {
     'github': `<svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>`,
     'leetcode': `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414 0-1.954l-6.77-6.646c-.742-.727-1.897-.732-2.652-.01l-.014.014-4.248 4.168a2.532 2.532 0 0 1-1.396.657 2.457 2.457 0 0 1-1.637-.588 2.364 2.364 0 0 1-.806-1.745c0-1.077.728-2.029 1.767-2.316l8.807-8.643a1.375 1.375 0 0 0 .408-1.253 1.375 1.375 0 0 0-1.374-1.254zm10.435 15.345l-2.396 2.392c-2.211 2.207-5.815 2.239-8.063.074l-4.277-4.193a5.938 5.938 0 0 1-1.271-1.818 5.83 5.83 0 0 1-.349-1.017 5.527 5.527 0 0 1-.062-2.362 5.35 5.35 0 0 1 .125-.513 5.266 5.266 0 0 1 1.209-2.104l3.854-4.126 5.406-5.788a1.374 1.374 0 0 1 1.922 0l8.777 8.611c1.039.287 1.767 1.239 1.767 2.316a2.364 2.364 0 0 1-.806 1.745 2.457 2.457 0 0 1-1.637.588 2.532 2.532 0 0 1-1.396-.657l-4.248-4.168-.014-.014c-.755-.722-1.91-.717-2.652.01l-6.77 6.646c-.54.54-.54 1.414 0 1.954l6.77 6.646c.755.722 1.91.717 2.652-.01l.014-.014 4.248-4.168a2.532 2.532 0 0 1 1.396-.657 2.457 2.457 0 0 1 1.637.588 2.364 2.364 0 0 1 .806 1.745c0 1.077-.728 2.029-1.767 2.316z"></path></svg>`,
     'gfg': `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm-1.25 17.5c-2.485 0-4.5-2.015-4.5-4.5s2.015-4.5 4.5-4.5c1.228 0 2.342.492 3.15 1.286l-1.35 1.35c-.47-.46-1.11-.736-1.8-.736-1.436 0-2.6 1.164-2.6 2.6s1.164 2.6 2.6 2.6c1.17 0 2.16-.77 2.48-1.85h-2.48v-1.9h4.48c.05.26.08.53.08.8 0 2.76-1.95 4.85-4.56 4.85z"></path></svg>`,
+    'eye': `<svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>`,
+    'download': `<svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>`,
     'external-link': `<svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>`
   };
   return icons[name] || '';
@@ -48,6 +50,12 @@ document.addEventListener('DOMContentLoaded', () => {
             <p class="cert-name">${cert.title}</p>
             <p class="cert-issuer">${cert.issuer}</p>
           </div>
+          ${cert.file ? `
+            <div class="cert-actions">
+              <a href="${cert.file}" target="_blank" rel="noopener" class="cert-action-btn" title="View certificate" aria-label="View ${cert.title} certificate">${getIcon('eye')}</a>
+              <a href="${cert.file}" download="${cert.downloadName || ''}" class="cert-action-btn" title="Download certificate" aria-label="Download ${cert.title} certificate">${getIcon('download')}</a>
+            </div>
+          ` : ''}
         </div>
       `).join('');
     }

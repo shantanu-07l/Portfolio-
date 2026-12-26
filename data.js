@@ -81,22 +81,30 @@ const PORTFOLIO_DATA = {
     {
       title: 'Data Structures and Algorithms using Java',
       issuer: 'Apna College',
-      type: 'Certification'
+      type: 'Certification',
+      file: 'assets/certificates/DSA_with_Java_Apna_College.pdf',
+      downloadName: 'Shantanu_Sapkal_DSA_with_Java_Certificate.pdf'
     },
     {
       title: 'Full Stack Web Development',
       issuer: 'Apna College',
-      type: 'Certification'
+      type: 'Certification',
+      file: 'assets/certificates/Full_Stack_Web_Development_Apna_College.pdf',
+      downloadName: 'Shantanu_Sapkal_Full_Stack_Web_Development_Certificate.pdf'
     },
     {
       title: 'JavaScript',
-      issuer: 'IBM SkillsBuild',
-      type: 'Certification'
+      issuer: 'IBM SkillsBuild · Codecademy',
+      type: 'Certification',
+      file: 'assets/certificates/JavaScript_IBM_SkillsBuild.pdf',
+      downloadName: 'Shantanu_Sapkal_JavaScript_IBM_SkillsBuild_Certificate.pdf'
     },
     {
       title: 'Git and GitHub',
-      issuer: 'IBM SkillsBuild',
-      type: 'Certification'
+      issuer: 'IBM SkillsBuild · IBM Developer',
+      type: 'Certification',
+      file: 'assets/certificates/Git_and_GitHub_IBM_SkillsBuild.pdf',
+      downloadName: 'Shantanu_Sapkal_Git_and_GitHub_IBM_SkillsBuild_Certificate.pdf'
     },
     {
       title: '520+ DSA Problems Solved',

@@ -608,8 +608,13 @@ body {
   border-radius: var(--card-radius);
   padding: 1.25rem 1.5rem;
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 0.75rem;
+  transition: border-color 0.3s ease;
+}
+
+.cert-card:hover {
+  border-color: rgba(45, 212, 191, 0.35);
 }
 
 .cert-dot {
@@ -617,8 +622,12 @@ body {
   height: 10px;
   border-radius: 50%;
   background-color: var(--accent);
-  margin-top: 6px;
   flex-shrink: 0;
+}
+
+.cert-info {
+  flex: 1;
+  min-width: 0;
 }
 
 .cert-info .cert-name {
@@ -631,6 +640,39 @@ body {
 .cert-info .cert-issuer {
   color: var(--text-secondary);
   font-size: 0.85rem;
+}
+
+.cert-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.cert-action-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background-color: rgba(255, 255, 255, 0.03);
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.cert-action-btn:hover {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg-primary);
+  transform: translateY(-1px);
+}
+
+.cert-action-btn svg {
+  width: 16px;
+  height: 16px;
 }
 
 /* Projects Section */

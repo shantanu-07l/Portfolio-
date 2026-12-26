@@ -151,6 +151,7 @@ The portfolio includes:
 ```text
 Portfolio/
 ├── assets/
+│   ├── certificates/             # Downloadable certificate PDFs
 │   ├── Shantanu_Resume.pdf       # Downloadable resume
 │   └── profile.jpeg              # Profile photograph
 │
